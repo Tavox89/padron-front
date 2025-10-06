@@ -1,0 +1,14 @@
+# Dependencias y builds
+node_modules/
+dist/
+build/
+
+# Entornos y secretos
+.env
+.env.*
+!.env.example
+
+# Varias
+*.log
+.DS_Store
+coverage/
